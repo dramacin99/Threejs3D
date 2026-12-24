@@ -1,0 +1,24 @@
+{
+  "name": "explaner3d",
+  "version": "1.0.0",
+  "description": "3D PBR Realistis Explainer Video Engine menggunakan Three.js dan Remotion",
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render src/index.ts MainEpisode out/final-video.mp4 --gl=angle"
+  },
+  "dependencies": {
+    "@react-three/drei": "^9.114.0",
+    "@react-three/fiber": "^8.17.10",
+    "@remotion/cli": "^4.0.220",
+    "@remotion/three": "^4.0.220",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.220",
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/three": "^0.169.0",
+    "typescript": "^5.6.3"
+  }
+}
