@@ -11,7 +11,7 @@ Engine video edukasi 3D vertikal (9:16) berbasis **Three.js (PBR Realistis + HDR
 
 ## Cara Render di Google Colab (T4 GPU)
 ```python
-!git clone https://github.com/dramacin99/Explaner3D.git project
+!git clone https://github.com/dramacin99/Threejs3D project
 %cd project
 
 !curl -fsSL https://deb.nodesource.com/setup_20.x | sudo -E bash -
